@@ -81,6 +81,7 @@ const server = http.createServer(async (req, res) => {
   upstream.searchParams.set("screenshot.type", microlinkType);
   upstream.searchParams.set("viewport.width", String(width));
   upstream.searchParams.set("viewport.height", String(height));
+  upstream.searchParams.set("viewport.deviceScaleFactor", "1");
   if (MICROLINK_API_KEY) {
     upstream.searchParams.set("apiKey", MICROLINK_API_KEY);
   }

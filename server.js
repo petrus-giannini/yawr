@@ -1,3 +1,17 @@
+/* ────────── yawr ──────────────────────────────────────────────────────
+ *
+ * Yet Another Webpage Renderer
+ * 
+ * Copyright (C) 2026 Pietro Giannini
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ * 
+ * ─────────────────────────────────────────────────────────────────────*/
+
+
 import http from "node:http";
 
 const MICROLINK_ENDPOINT = "https://api.microlink.io/";

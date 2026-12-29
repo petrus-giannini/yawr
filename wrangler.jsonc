@@ -1,0 +1,17 @@
+{
+  // Configurazione di Cloudflare Workers.
+  // "name" deve coincidere con il nome del Worker nella dashboard.
+  "name": "yawr",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+
+  // Browser Run: il browser che produce gli screenshot. Non servono chiavi.
+  "browser": { "binding": "BROWSER" },
+
+  // Indispensabile: senza, ogni deploy cancella le variabili impostate nella
+  // dashboard, compresa la whitelist ALLOWED_DOMAINS.
+  "keep_vars": true,
+
+  "observability": { "enabled": true }
+}
